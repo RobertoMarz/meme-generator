@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTRL + ALT + MEME</title>
+    <!-- Link Style Sheet -->
+    <link rel="stylesheet" href="app.css">
+    <!-- Font Links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <!-- Adding personal logo and Header -->
+        <img src="logo.png" alt="CTRL + ALT + MEME logo" class="logo" />
+        <div class="headerText">
+            <h1>CTRL + ALT + MEME</h1>
+            <p>Create and share your own memes by pasting an image URL and adding text.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="controls">
+            <!-- Input Form -->
+            <form id="memeForm">
+                <!-- Top Text wrapper -->
+                <div class="topText">
+                    <label for="topText">Top Text:</label>
+                    <input type="text" id="topText" name="topText" placeholder="Enter top text here" required minlength="1" />
+                </div>
+                <!-- Bottom Text wrapper -->
+                <div class="bottomText">
+                    <label for="bottomText">Bottom Text:</label>
+                    <input type="text" id="bottomText" name="bottomText" placeholder="Enter bottom text here" required minlength="1" />
+                </div>
+                <!-- Image URL wrapper -->
+                <div class="imageUrl">
+                    <label for="imageUrl">Image URL:</label>
+                    <input type="url" id="imageUrl" name="imageUrl" placeholder="Enter image URL here" required />
+                </div>
+                <!-- Submit Button -->
+                <div class="submitBtn">
+                    <button type="submit">Generate</button>
+                </div>
+            </form>
+        </section>
+        <!-- Generated Memes -->
+        <section class="history">
+            <h2>Meme History</h2>
+            <!-- Empty Meme container -->
+            <div id="memeHistory">
+            </div>
+        </section>
+    </main>
+</body>
+<!-- Linking my JavaScript file -->
+<script src="main.js"></script>
+</html>
