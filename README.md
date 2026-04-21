@@ -2,6 +2,9 @@
 
 A responsive meme generator built with **HTML, CSS, and vanilla JavaScript**. The project allows users to create custom memes by entering an image URL and adding top and bottom text, then renders each meme dynamically into a reusable history gallery.
 
+## Live Demo
+Link: https://robertomarz.github.io/meme-generator/
+
 ## Overview
 
 This project was built as a front-end exercise focused on **DOM manipulation**, **form handling**, and **responsive UI design**. Users can generate memes by submitting an image URL with custom overlay text, and each created meme is added instantly to a history section on the page. The layout was designed with a **mobile-first approach** and scales into a larger multi-column gallery on desktop.
